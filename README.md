@@ -25,7 +25,7 @@ I'm a Computer Science & Engineering student at East West University, Dhaka, and
 
 <p align="center">
   <img src="my-work.svg" alt="Animated scenes of my work: line follower robots, ESP32 and sensors, AI that ranks water leaks, and a 3D skiing game" width="100%">
-</p>
+</p>  
 
 ## 💻 Tech Stack
 
