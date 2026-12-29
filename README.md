@@ -54,6 +54,13 @@ I'm a Computer Science & Engineering student at East West University, Dhaka, and
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
+
+**Game design**
+
+![Game Design](https://img.shields.io/badge/Game_Design-7C3AED?style=for-the-badge)
+![Playtesting](https://img.shields.io/badge/Playtesting-0F766E?style=for-the-badge)
+![AI-Assisted Development](https://img.shields.io/badge/AI--Assisted_Development-D97757?style=for-the-badge)
+
 ## 🎮 Contribution Graph:
 
 <p align="center">
