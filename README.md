@@ -21,15 +21,11 @@ I'm a Computer Science & Engineering student at East West University, Dhaka, and
 - 🤝 **Open to:** open-source robotics, automation and data projects
 - 💬 **Ask me about:** Arduino, ESP32, sensors and hackathons
 
-## 🚀 Projects
+## ⚡ What I Work On
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| [**REACT 2026 line follower**](https://github.com/Srabonchakraborty/react-2026-line-follower) | Follows a line with 16 sensors, explores a maze and repeats the route | Arduino, C++, PID |
-| [**Fast Robox line follower**](https://github.com/Srabonchakraborty/fast-robox-line-follower) | Follows a line with 14 sensors, crosses gaps and finds the line again when it is lost | Arduino, C++, PD control |
-| [**ESP32 safety monitor**](https://github.com/Srabonchakraborty/esp32-safety-monitor) | Reads RFID, temperature and flame sensors on two cores, with a watchdog | ESP32, FreeRTOS, C++ |
-| [**AquaSentinel**](https://github.com/Srabonchakraborty/aquasentinel) | Ranks likely water leaks for repair crews. Team project, NeuraHack 2026 final | Python, FastAPI, scikit-learn |
-| [**Himrekha**](https://github.com/Srabonchakraborty/Himrekha) | A 3D skiing game in the browser. My idea, design and testing, coded with AI. [Play it](https://srabonchakraborty.github.io/Himrekha/) | JavaScript, three.js |
+<p align="center">
+  <img src="my-work.svg" alt="Animated scenes of my work: line follower robots, ESP32 and sensors, AI that ranks water leaks, and a 3D skiing game" width="100%">
+</p>
 
 ## 💻 Tech Stack
 
