@@ -35,7 +35,7 @@ Email Me 👉 ✉️ **chakrabortysrabon253@gmail.com** For Collaboration/Projec
 - ⚡ **Fun fact:**  I don't just write code; I make code move things in the real world!!
   
 ## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/srabon.chakraborty.351656) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/srabon_chakraborty_) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:chakrabortysrabon253@gmail.com) 
+[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/srabon.chakraborty.351656) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/srabon_chakraborty_) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:chakrabortysrabon253@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%231877F2.svg?logo=LinkedIn&logoColor=white)](https://www.linkedin.com/in/srabonchakraborty/)
 
 <!-- Snake Game Repo View -->
 ## 🎮 Contribution Graph:
